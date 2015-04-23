@@ -10,12 +10,12 @@ Nasza aplikacja ma zawierać następującą funkcjonalność:
 * Publikacja wyniku na Facebooku
 * Społecznościowe wyzwania <br>
 
-Szczegółowe funkcjonowanie aplikacji (w tym przykładowe makiety aplikacji) zawarte jest na diagramach poniżej:
+Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) zawarte jest na diagramach poniżej:
 
 **2. Diagramy funkcjonowania aplikacji:**
 
 // TODO
 
-**3. Makiety aplikacji:**
+**3. Założeniowe makiety aplikacji:**
 
 // TODO
