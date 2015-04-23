@@ -10,6 +10,8 @@ Nasza aplikacja ma zawierać następującą funkcjonalność:
 * Publikacja wyniku na Facebooku
 * Społecznościowe wyzwania <br>
 
+Innymi słowy: osoba posługująca się naszą aplikacją będzie miała przedstawioną stosowną wizualizację na mapce, na której to będą wyróżniane punkty, jeśli dojdzie do odczytu nalepki (np: zmiana punktów na mapie na kolor czerwony), a także będzie widoczna trasa biegu (lub też przechadzki). Ponadto będzie mierzony czas całego biegu (przechadzki), a także czas pomiędzy zeskanowaniem dwóch nalepek. Ponadto użytkownik po najechaniu na rozwijane po lewo menu będzie mógł dokonać stosownych ustawień oraz będzie mógł podejrzeć informacje o miejscu związanym z nalepką. <br>
+
 Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) zawarte jest na diagramach poniżej:
 
 **2. Diagramy funkcjonowania aplikacji:**
