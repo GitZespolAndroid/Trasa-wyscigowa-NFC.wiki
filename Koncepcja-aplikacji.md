@@ -8,7 +8,7 @@ Nasza aplikacja ma zawierać następującą funkcjonalność:
 * Historia biegów
 * Prezentacja najlepszego czasu biegu
 * Publikacja wyniku na Facebooku
-* Społecznościowe wyzwania <br>
+* Społecznościowe wyzwania <br><br>
 
 Szczegółowe funkcjonowanie aplikacji zawarte jest na diagramach poniżej:
 
