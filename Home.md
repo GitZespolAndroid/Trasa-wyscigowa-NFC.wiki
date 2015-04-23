@@ -1,11 +1,9 @@
-Witajcie na stronie naszego projektu!
+### WITAJCIE NA STRONIE PROJEKTU ZWIĄZANEGO Z TRASĄ WYŚCIGOWĄ NFC!
 
-Nasz projekt skupia się wokół aplikacji, która ma być związana z trasami wyścigowymi w oparciu o technologię NFC jako narzędzie lokalizacji w terenie. Mamy nadzieję, że nasza aplikacja będzie czymś wyjątkowym :)
+Chcesz sobie pobiegać w terenie, a jednocześnie nie wiesz co zrobić z nalepkami NFC, które kupiłeś? A może masz słabą pamięć lub chcesz sobie oznaczyć poszczególne miejsca, aby wiedzieć gdzie jesteś (np: po długim melanżu i koniecznym powrocie do domu? :P) Jeśli tak to dobrze trafiłeś! Bo my twoje oczekiwania spełnimy!
 
-Zespół tworzący aplikację:
-Członek 1
-Członek 2
-Członek 3
-Członek 4
+Już dziś obserwuj postępy naszych prac nad tą jedyną w swoim rodzaju aplikacją, która mamy nadzieję spodoba się tobie! Wszelkie informacje z nią związane znajdziesz na stronach wiki umieszczonych po prawo.
 
-Nasza aplikacja jest opensourcowa :D
+Miłego dnia/wieczoru
+
+GitZespółAndroid :D
