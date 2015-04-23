@@ -16,9 +16,9 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 
 **2. Diagramy funkcjonowania aplikacji:**
 
-* Diagram przypadków użycia:
+* _Diagram przypadków użycia:_
 
-* Diagram czynności:
+* _Diagram czynności:_
 
 // TODO
 
