@@ -1,4 +1,4 @@
-Skład zespołu projektu:
+### Skład zespołu projektu:
 
 1. Członek 1 - Lider zespołu
 2. Członek 2 - Project Manager
