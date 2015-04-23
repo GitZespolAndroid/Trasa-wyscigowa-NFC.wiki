@@ -1,6 +1,6 @@
 ### O projekcie (aplikacji):
 
-**1. Cele:**
+**1. Cele aplikacji:**
   * Stworzenie podstawowej aplikacji dla biegaczy, dla których używanie tradycyjnych map jest za skomplikowane
   * Ułatwienie użytkownikowi orientacji w terenie (w różnych okolicznościach np: w trakcie powrotu z imprezy, czy też będąc w danym miejscu raz "na ruski rok")
 
@@ -13,5 +13,5 @@
 **3. Wykorzystywane środowisko programistyczne:**
   * Aplikacja jest rozwijana w środowisku Android Studio 1.1.0, w języku Java
 
-
+<br>
 Koncepcja aplikacji zawarta została na odrębnej stronie (o tym samym tytule).
