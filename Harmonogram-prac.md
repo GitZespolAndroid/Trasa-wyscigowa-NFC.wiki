@@ -1,4 +1,4 @@
-Harmonogram prac związany z budową i rozwojem naszej aplikacji jest następujący:
+### Harmonogram prac związany z budową i rozwojem naszej aplikacji:
 
 * 23.03.2015r. - Spotkanie organizacyjne
 * 22.04.2015r. - Utworzenie repozytorium projektu związanego z aplikacją
