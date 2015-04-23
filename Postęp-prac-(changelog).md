@@ -1,4 +1,4 @@
-Postęp prac nad aplikacją:
+### Postęp prac nad aplikacją:
 - Wersja 0.0.1 (na dzień 23.04.2015r.):
   * Obsługa odczytu danych w postaci tekstu z nalepek NFC
   * Dodana obsługa przycisku START i STOP
