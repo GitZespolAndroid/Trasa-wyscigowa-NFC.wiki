@@ -14,4 +14,5 @@
 **3. Wykorzystywane środowisko programistyczne:**
   * Aplikacja jest rozwijana w środowisku Android Studio 1.1.0, w języku Java
 
+
 Koncepcja aplikacji zawarta została na odrębnej stronie (o tym samym tytule).
