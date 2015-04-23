@@ -1,5 +1,5 @@
 ### Changelog:
-- Wersja 0.0.1 (na dzień 23.04.2015r.):
+- Wersja 0.0.1:
   * Obsługa odczytu danych w postaci tekstu z nalepek NFC
   * Dodana obsługa przycisku START i STOP
   * Pomiar czasu biegu w oparciu o stoper
