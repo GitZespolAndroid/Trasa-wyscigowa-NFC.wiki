@@ -1,7 +1,7 @@
 ### O projekcie (aplikacji):
 
 1. Cele:
-   Nasze cele związane z docelową aplikacją są dwojakie: 
+   <br>Nasze cele związane z docelową aplikacją są dwojakie: 
     * Stworzenie podstawowej aplikacji dla biegaczy, dla których używanie tradycyjnych map jest za skomplikowane
     * Ułatwienie użytkownikowi orientacji w terenie (w różnych okolicznościach)
 
