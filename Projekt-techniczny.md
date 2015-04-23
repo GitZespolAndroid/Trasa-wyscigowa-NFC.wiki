@@ -5,11 +5,11 @@
 2. Facebook SDK v.4.0.2
 3. Google Maps Android API v.2
 
-* Diagramy klas:
+* Diagramy klas:<br>
 // TODO
 
-* Diagramy sekwencji:
+* Diagramy sekwencji:<br>
 // TODO
 
-* Wizualizacja docelowych makiet aplikacji:
+* Wizualizacja docelowych makiet aplikacji:<br>
 // TODO
