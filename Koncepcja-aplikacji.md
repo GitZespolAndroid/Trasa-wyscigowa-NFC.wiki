@@ -10,7 +10,7 @@ Nasza aplikacja ma zawierać następującą funkcjonalność:
 * Publikacja wyniku na Facebooku
 * Społecznościowe wyzwania <br>
 
-Szczegółowe funkcjonowanie aplikacji zawarte jest na diagramach poniżej:
+Szczegółowe funkcjonowanie aplikacji (w tym przykładowe makiety aplikacji) zawarte jest na diagramach poniżej:
 
 **2. Diagramy funkcjonowania aplikacji:**
 
