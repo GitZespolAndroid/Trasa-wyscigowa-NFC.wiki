@@ -1,6 +1,6 @@
 ### Koncepcja aplikacji:
 
-**1. Opis:**
+**1. Opis:** <br>
 Nasza aplikacja ma zawierać następującą funkcjonalność:
 * 
 
