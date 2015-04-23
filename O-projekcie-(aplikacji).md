@@ -1,7 +1,8 @@
 ### O projekcie (aplikacji):
 
 **1. Cele:**
-  * Aplikacja jest pisana na platformę Android (na wersję co najmniej Gingerbread (tj. 2.3))
+  * Stworzenie podstawowej aplikacji dla biegaczy, dla których używanie tradycyjnych map jest za skomplikowane
+  * Ułatwienie użytkownikowi orientacji w terenie (w różnych okolicznościach np: w trakcie powrotu z imprezy, czy też będąc w danym miejscu raz "na ruski rok")
 
 **2. Wymagania i ograniczenia:**
   * Aplikacja jest pisana na platformę Android (na wersję co najmniej Gingerbread (tj. 2.3))
