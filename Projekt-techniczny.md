@@ -1,7 +1,7 @@
 ### Projekt techniczny:
 
 * Wykorzystane technologie:<br>
-* Klasy Androida do obsługi komponentów aplikacji (z bibliotek standardowych)
+1. Klasy Androida do obsługi komponentów aplikacji (z bibliotek standardowych)
 2. Facebook SDK v.4.0.2
 3. Google Maps Android API v.2
 
