@@ -8,11 +8,11 @@
 -GPS<br>
 -Internet<br>
 
-*** Diagramy klas:<br>**
+**Diagramy klas:**<br>
 // TODO
 
-*** Diagramy sekwencji:<br>**
+**Diagramy sekwencji:**<br>
 // TODO
 
-*** Wizualizacja docelowych makiet aplikacji:<br>**
+**Wizualizacja docelowych makiet aplikacji:**<br>
 // TODO
