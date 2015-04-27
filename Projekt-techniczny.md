@@ -14,5 +14,5 @@
 **Diagramy sekwencji:**<br>
 // TODO
 
-**Wizualizacja docelowych makiet aplikacji:**<br>
+**Wizualizacje aplikacji**<br>
 // TODO
