@@ -24,7 +24,7 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 
 **3. Makiety aplikacji:**
 
-* http://postimg.org/image/wfk0r80bd/
+* http://postimg.org/image/wfk0r80bd/ - Główne Activiyty
 * http://postimg.org/image/ch45oufmh/
 * http://postimg.org/image/t50poggpl/
 * http://postimg.org/image/m6rjlec9l/
