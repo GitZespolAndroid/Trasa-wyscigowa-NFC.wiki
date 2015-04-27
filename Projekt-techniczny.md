@@ -36,4 +36,4 @@
 * http://postimg.org/image/sbvs2nm29/ - Informacja o braku włączonego NFC
 * http://postimg.org/image/mmfjicfw1/ - Informacja o braku włączonego NFC i GPS
 
-Wizualizacje zostały stworzone za pomocą programu Evolus Pencil v2.0.5
+Wizualizacje zostały stworzone za pomocą programu Evolus Pencil v2.0.5. Wizualizacje mogą się jeszcze zmienić.
