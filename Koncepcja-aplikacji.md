@@ -42,3 +42,5 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 * http://postimg.org/image/5bceme6jd/ - Informacja o braku włączonego GPS
 * http://postimg.org/image/se7zioec9/ - Informacja o braku włączonego NFC
 * http://postimg.org/image/k7fzr3o9l/ - Informacja o braku włączonego NFC i GPS
+
+Makiety zostały stworzone w oparciu o program FireframeSketcher Studio v4.4.5
