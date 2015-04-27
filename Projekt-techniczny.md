@@ -15,4 +15,25 @@
 // TODO
 
 **Wizualizacje aplikacji:**<br>
-// TODO
+
+* http://postimg.org/image/9tmu4oewh/ - Główne activity
+* http://postimg.org/image/kdwrn9je9/ - Menu rozwijane z lewej strony głównego activity
+* http://postimg.org/image/x6ph0xkdt/ - Zapis wyniku biegu do historii
+* http://postimg.org/image/verwsabn5/ - Najlepszy wynik biegu
+* http://postimg.org/image/rq6t6jr01/ - Ustawienia
+* http://postimg.org/image/wpzo0r78x/ - Historia biegów
+* http://postimg.org/image/iv1diactt/ - Informacje o miejscu
+* http://postimg.org/image/6iyh4soz5/ - Informacja o dobrej nalepce
+* http://postimg.org/image/mz2cas8s1/ - Informacja o dobrej nalepce na końcu trasy
+* http://postimg.org/image/5r4zx2zjl/ - Informacja z złej nalepce
+* http://postimg.org/image/dhbs281v5/ - Informacja o złej nalepce na końcu trasy
+* http://postimg.org/image/px8hvyv75/ - Informacja o złej, ponownie zeskanowanej nalepce, gdy druga wcześniejsza była dobra
+* http://postimg.org/image/e7zwu9eup/ - Informacja o złej, ponownie zeskanowanej nalepce, gdy druga wcześniejsza była zła
+* http://postimg.org/image/3q9uyie0h/ - Informacja o braku GPS w urządzeniu
+* http://postimg.org/image/yhx89efzl/ - Informacja o braku NFC w urządzeniu
+* http://postimg.org/image/xtodqgh9t/ - Informacja o braku NFC i GPS w urządzeniu
+* http://postimg.org/image/oppyq0fox/ - Informacja o braku włączonego GPS
+* http://postimg.org/image/sbvs2nm29/ - Informacja o braku włączonego NFC
+* http://postimg.org/image/mmfjicfw1/ - Informacja o braku włączonego NFC i GPS
+
+Wizualizacje zostały stworzone za pomocą programu Evolus Pencil v2.0.5
