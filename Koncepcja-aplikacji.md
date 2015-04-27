@@ -23,7 +23,6 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 // TODO
 
 **3. Makiety aplikacji:**
-
 * http://postimg.org/image/wfk0r80bd/ - Główne activity
 * http://postimg.org/image/ch45oufmh/ - Menu rozwijane z lewej strony głównego activity
 * http://postimg.org/image/t50poggpl/ - Zapis wyniku biegu do historii
