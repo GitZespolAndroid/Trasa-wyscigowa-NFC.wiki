@@ -14,5 +14,5 @@
 **Diagramy sekwencji:**<br>
 // TODO
 
-**Wizualizacje aplikacji**<br>
+**Wizualizacje aplikacji:**<br>
 // TODO
