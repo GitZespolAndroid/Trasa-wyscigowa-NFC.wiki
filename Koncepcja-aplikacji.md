@@ -22,6 +22,24 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 
 // TODO
 
-**3. Założeniowe makiety aplikacji:**
+**3. Makiety aplikacji:**
 
-// TODO
+* http://postimg.org/image/wfk0r80bd/
+* http://postimg.org/image/ch45oufmh/
+* http://postimg.org/image/t50poggpl/
+* http://postimg.org/image/m6rjlec9l/
+* http://postimg.org/image/7xwz0g42h/
+* http://postimg.org/image/lq6byyoih/
+* http://postimg.org/image/6rnx4j9g9/
+* http://postimg.org/image/rae7vuxzt/
+* http://postimg.org/image/wea2xsyhl/
+* http://postimg.org/image/obgyjlk7t/
+* http://postimg.org/image/ox5xfpfa1/
+* http://postimg.org/image/553rgf3q1/
+* http://postimg.org/image/ie815nwrd/
+* http://postimg.org/image/jqpq7ju6x/
+* http://postimg.org/image/ymtbc9bx5/
+* http://postimg.org/image/yb6t2dp5l/
+* http://postimg.org/image/5bceme6jd/
+* http://postimg.org/image/se7zioec9/
+* http://postimg.org/image/k7fzr3o9l/
