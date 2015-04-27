@@ -26,20 +26,20 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 
 * http://postimg.org/image/wfk0r80bd/ - Główne activity
 * http://postimg.org/image/ch45oufmh/ - Menu rozwijane z lewej strony głównego activity
-* http://postimg.org/image/t50poggpl/ -
-* http://postimg.org/image/m6rjlec9l/
-* http://postimg.org/image/7xwz0g42h/
-* http://postimg.org/image/lq6byyoih/
-* http://postimg.org/image/6rnx4j9g9/
-* http://postimg.org/image/rae7vuxzt/
-* http://postimg.org/image/wea2xsyhl/
-* http://postimg.org/image/obgyjlk7t/
-* http://postimg.org/image/ox5xfpfa1/
-* http://postimg.org/image/553rgf3q1/
-* http://postimg.org/image/ie815nwrd/
-* http://postimg.org/image/jqpq7ju6x/
-* http://postimg.org/image/ymtbc9bx5/
-* http://postimg.org/image/yb6t2dp5l/
-* http://postimg.org/image/5bceme6jd/
-* http://postimg.org/image/se7zioec9/
-* http://postimg.org/image/k7fzr3o9l/
+* http://postimg.org/image/t50poggpl/ - Zapis wyniku biegu do historii
+* http://postimg.org/image/m6rjlec9l/ - Najlepszy wynik biegu
+* http://postimg.org/image/7xwz0g42h/ - Ustawienia
+* http://postimg.org/image/lq6byyoih/ - Historia biegów
+* http://postimg.org/image/6rnx4j9g9/ - Informacje o miejscu
+* http://postimg.org/image/rae7vuxzt/ - Informacja o dobrej nalepce
+* http://postimg.org/image/wea2xsyhl/ - Informacja o dobrej nalepce na końcu trasy
+* http://postimg.org/image/obgyjlk7t/ - Informacja z złej nalepce
+* http://postimg.org/image/ox5xfpfa1/ - Informacja o złej nalepce na końcu trasy
+* http://postimg.org/image/553rgf3q1/ - Informacja o złej, ponownie zeskanowanej nalepce, gdy druga wcześniejsza była dobra
+* http://postimg.org/image/ie815nwrd/ - Informacja o złej, ponownie zeskanowanej nalepce, gdy druga wcześniejsza była zła
+* http://postimg.org/image/jqpq7ju6x/ - Informacja o braku GPS w urządzeniu
+* http://postimg.org/image/ymtbc9bx5/ - Informacja o braku NFC w urządzeniu
+* http://postimg.org/image/yb6t2dp5l/ - Informacja o braku NFC i GPS w urządzeniu
+* http://postimg.org/image/5bceme6jd/ - Informacja o braku włączonego GPS
+* http://postimg.org/image/se7zioec9/ - Informacja o braku włączonego NFC
+* http://postimg.org/image/k7fzr3o9l/ - Informacja o braku włączonego NFC i GPS
