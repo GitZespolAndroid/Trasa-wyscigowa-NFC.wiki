@@ -24,7 +24,7 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 
  - https://mega.co.nz/#fm/bYpyXKYZ
 
-Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD - ze względu na duży rozmiar plików PNG mogą być problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
+Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD - ze względu na duży rozmiar plików PNG mogą być problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku, przy czym w zupełności wystarczy użycie domyślnej przeglądarki obrazów (w systemie Windows)). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
 
 **3. Makiety aplikacji:**
 * http://postimg.org/image/wfk0r80bd/ - Główne activity
