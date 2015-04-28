@@ -18,9 +18,13 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 
 * _Diagram przypadków użycia:_
 
+ - https://mega.co.nz/#fm/bEh0GA7D
+
 * _Diagram czynności:_
 
-// TODO
+ - https://mega.co.nz/#fm/bYpyXKYZ
+
+Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD - ze względu na duży rozmiar plików PNG mogą być problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku).
 
 **3. Makiety aplikacji:**
 * http://postimg.org/image/wfk0r80bd/ - Główne activity
