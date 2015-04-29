@@ -8,11 +8,13 @@
 * GPS<br>
 * Internet<br>
 
-**Diagramy klas:**<br>
-// TODO
+**Diagramy funkcjonowania aplikacji:**<br>
 
-**Diagramy sekwencji:**<br>
-// TODO
+* Diagramy klas:<br>
+- https://mega.co.nz/#fm/LB4UCI6C
+
+* Diagramy sekwencji:<br>
+- https://mega.co.nz/#fm/LJQyDQpA
 
 **Wizualizacje aplikacji:**<br>
 
