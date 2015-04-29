@@ -11,10 +11,10 @@
 **Diagramy funkcjonowania aplikacji:**<br>
 
 * Diagramy klas:<br>
-- https://mega.co.nz/#fm/LB4UCI6C
+-https://mega.co.nz/#fm/LB4UCI6C
 
 * Diagramy sekwencji:<br>
-- https://mega.co.nz/#fm/LJQyDQpA
+-https://mega.co.nz/#fm/LJQyDQpA
 
 **Wizualizacje aplikacji:**<br>
 
