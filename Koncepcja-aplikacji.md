@@ -18,11 +18,11 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
 
 * _Diagram przypadków użycia:_
 
- - https://mega.co.nz/#fm/bEh0GA7D
+ - https://mega.co.nz/#F!icZzQKSC!5r5wnt52lmGhZpBwOSTleg
 
 * _Diagram czynności:_
 
- - https://mega.co.nz/#fm/bYpyXKYZ
+ - https://mega.co.nz/#F!PYYXlZSR!WRuppSx-HFpHAMe_1m-RVA
 
 Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD - ze względu na duży rozmiar plików PNG mogą być problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku, przy czym w zupełności wystarczy użycie domyślnej przeglądarki obrazów (w systemie Windows)). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
 
