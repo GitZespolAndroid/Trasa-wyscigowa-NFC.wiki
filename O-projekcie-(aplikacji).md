@@ -5,7 +5,7 @@
   * Ułatwienie użytkownikowi orientacji w terenie (w różnych okolicznościach np: w trakcie powrotu z imprezy, czy też będąc w danym miejscu raz "na ruski rok")
 
 **2. Wymagania i ograniczenia:**
-  * Aplikacja jest pisana na platformę Android (na wersję co najmniej Gingerbread (tj. 2.3))
+  * Aplikacja jest pisana na platformę Android (na wersję co najmniej 4.4)
   * Obsługiwane urządzenia: dowolne (telefony, tablety itp.)
   * Do poprawnej obsługi urządzenia powinny mieć wbudowany czytnik NFC, GPS oraz sprawne połączenie z internetem (WiFi lub połączenie komórkowe)
   *  Obsługiwane rozdzielczości: HDPI i wzwyż
