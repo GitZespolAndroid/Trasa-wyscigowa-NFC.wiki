@@ -1,4 +1,4 @@
-Czy istnieją aplikacje podobne do naszej? <br>
+_Czy istnieją aplikacje podobne do naszej?_ <br>
 Okazuje się, że nie. Jak dotąd nie znaleźliśmy żadnej aplikacji, która wykorzystywałaby nalepki NFC do biegów i identyfikacji miejsc w terenie jednocześnie - co najwyżej natrafiliśmy na masę podobnych do siebie aplikacji, które jednak ograniczają się tylko do użycia map Google i GPS-a oraz które próbują prowadzić różne statystyki związane z biegami (również pod względem zdrowotnym) i potrafią być też płatne.
 
 Przykłady takich aplikacji:
