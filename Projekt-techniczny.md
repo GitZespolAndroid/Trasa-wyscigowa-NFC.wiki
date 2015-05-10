@@ -11,13 +11,14 @@
 **Diagramy funkcjonowania aplikacji:**<br>
 
 * Diagram klas:<br>
-  (- https://mega.co.nz/#F!eBQGHCKa!Gl4tFfAR8SyEdvflQTkVgg)
   - https://cloud.githubusercontent.com/assets/11905503/7554184/45ba0388-f71e-11e4-8a6c-35dbc9097bf8.png
+  - https://mega.co.nz/#F!eBQGHCKa!Gl4tFfAR8SyEdvflQTkVgg
 
 * Diagram sekwencji:<br>
+  - https://cloud.githubusercontent.com/assets/11905503/7554214/5aa49f0a-f71f-11e4-9654-28b45250f514.png
   - https://mega.co.nz/#F!OMwnXJiD!4Yoh1HI4uFBA1Y8eyQW_Qg
 
-Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD - ze względu na duży rozmiar plików PNG mogą być problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku, przy czym w zupełności wystarczy użycie domyślnej przeglądarki obrazów (w systemie Windows)). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
+Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD, przy czym pierwsze z nich dostępne są w pierwszych linkach, natomiast drugie (również z pierwszymi) dostępne są w drugich linkach (do pobrania na urządzenie). W przypadku korzystania z przeglądarki internetowej jeśli to konieczne nalezy korzystać z powiększeń, z kolei gdy mamy do czynienia z pobraniem plików na urządzenie należy zwrócić uwagę na pliki PNG, które e względu na duży rozmiar  mogą powodować problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku, przy czym w zupełności wystarczy użycie domyślnej przeglądarki obrazów (w systemie Windows)). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
 
 **Wizualizacje aplikacji:**<br>
 
