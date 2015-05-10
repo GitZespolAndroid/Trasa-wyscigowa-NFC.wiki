@@ -10,10 +10,11 @@
 
 **Diagramy funkcjonowania aplikacji:**<br>
 
-* Diagramy klas:<br>
-  - https://mega.co.nz/#F!eBQGHCKa!Gl4tFfAR8SyEdvflQTkVgg
+* Diagram klas:<br>
+  (- https://mega.co.nz/#F!eBQGHCKa!Gl4tFfAR8SyEdvflQTkVgg)
+  - https://cloud.githubusercontent.com/assets/11905503/7554184/45ba0388-f71e-11e4-8a6c-35dbc9097bf8.png
 
-* Diagramy sekwencji:<br>
+* Diagram sekwencji:<br>
   - https://mega.co.nz/#F!OMwnXJiD!4Yoh1HI4uFBA1Y8eyQW_Qg
 
 Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD - ze względu na duży rozmiar plików PNG mogą być problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku, przy czym w zupełności wystarczy użycie domyślnej przeglądarki obrazów (w systemie Windows)). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
