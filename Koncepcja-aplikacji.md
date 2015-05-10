@@ -26,7 +26,7 @@ Szczegółowe funkcjonowanie aplikacji (w tym założeniowe makiety aplikacji) z
  - https://cloud.githubusercontent.com/assets/11905503/7554201/3ba38ed6-f71f-11e4-8b1f-3bc24da996f3.png
  - https://mega.co.nz/#F!PYYXlZSR!WRuppSx-HFpHAMe_1m-RVA
 
-Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD, przy czym pierwsze z nich dostępne są w pierwszych linkach, natomiast drugie (również z pierwszymi) dostępne są w drugich linkach (do pobrania na urządzenie). Ze względu na duży rozmiar plików PNG mogą być problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku, przy czym w zupełności wystarczy użycie domyślnej przeglądarki obrazów (w systemie Windows)). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
+Powyższe diagramy zostały stworzone w oparciu o program Microsoft Visio 2003 (dostępne są pliki PNG i VSD, przy czym pierwsze z nich dostępne są w pierwszych linkach, natomiast drugie (również z pierwszymi) dostępne są w drugich linkach (do pobrania na urządzenie). W przypadku korzystania z przeglądarki internetowej jeśli to konieczne nalezy korzystać z powiększeń, z kolei gdy mamy do czynienia z pobraniem plików na urządzenie należy zwrócić uwagę na pliki PNG, które e względu na duży rozmiar  mogą powodować problemy z ich otwarciem - wówczas należy skorzystać z innych przeglądarek obrazów aż do skutku, przy czym w zupełności wystarczy użycie domyślnej przeglądarki obrazów (w systemie Windows)). Ze względu na bieżący rozwój oraz wychwytywane w trakcie błędy (których się spodziewamy) diagramy mogą ulec zmianie.
 
 **3. Makiety aplikacji:**
 * http://postimg.org/image/wfk0r80bd/ - Główne activity
