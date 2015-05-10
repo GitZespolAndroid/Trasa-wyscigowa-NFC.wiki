@@ -5,8 +5,11 @@
   * Dodany pomiar czasu biegu w oparciu o stoper
   * Zaimplementowana pierwsza wersja logiki analizującej kolejność odczytania nalepek
 
-- Wersja 0.0.2 (w trakcie rozwoju):
+- Wersja 0.0.2:
   * Dodane sprawdzenie czy urządzenie posiada NFC i GPS oraz czy są one włączone
   * Zaimplementowana mapa Google i ślad trasy na niej z punktami oraz informacjami
   * Dodany przycisk WCZYTAJ TRASĘ
   * Dodane rozwijane po lewo menu
+  * Dodane Informacje o miejscu, Historia biegów, Najlepszy Wynik, Ustawienia, O aplikacji (bez funkcjonalności)
+
+- Wersja 0.0.3 (w trakcie rozwoju)
