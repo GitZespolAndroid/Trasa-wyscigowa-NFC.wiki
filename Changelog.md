@@ -9,7 +9,8 @@
   * Dodane sprawdzenie czy urządzenie posiada NFC i GPS oraz czy są one włączone
   * Zaimplementowana mapa Google i ślad trasy na niej z punktami oraz informacjami
   * Dodany przycisk WCZYTAJ TRASĘ
-  * Dodane rozwijane po lewo menu
-  * Dodane Informacje o miejscu, Historia biegów, Najlepszy Wynik, Ustawienia, O aplikacji (bez funkcjonalności)
+  * Dodane rozwijane po lewo menu (z przechodzeniem do poszczególnych okien)
+  * Dodane: Informacje o miejscu, Historia biegów, Najlepszy Wynik, Ustawienia, O aplikacji (bez funkcjonalności)
+  * Dodane: Zapis biegu do historii, Najwyższy wynik (bez funkcjonalności)
 
 - Wersja 0.0.3 (w trakcie rozwoju)
