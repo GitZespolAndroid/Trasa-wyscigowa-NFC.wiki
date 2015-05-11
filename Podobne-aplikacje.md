@@ -11,4 +11,4 @@ Przykłady takich aplikacji:
 
 itp.
 
-W związku z tym faktem czujemy się usatysfakcjonowani, że przodujemy pod względem oryginalności naszej aplikacji (tj. wykorzystaniem technologii NFC i obydwu funkcjonalności naraz).
+W związku z tym faktem czujemy się usatysfakcjonowani, że przodujemy pod względem oryginalności naszej aplikacji (tj. wykorzystaniem technologii NFC i obydwu wcześniej wspomnianych funkcjonalności naraz).
