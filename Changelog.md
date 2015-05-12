@@ -12,5 +12,6 @@
   * Dodane rozwijane po lewo menu (z przechodzeniem do poszczególnych okien)
   * Dodane: Informacje o miejscu, Historia biegów, Najlepszy Wynik, Ustawienia, O aplikacji (bez funkcjonalności)
   * Dodane: Zapis biegu do historii, Najwyższy wynik (bez funkcjonalności)
+  * Zmienione uruchamianie stopera (uruchamia się dopiero wtedy gdy zostanie zeskanowana pierwsza nalepka, aniżeli wtedy gdy zostanie wciśnięty od razu przycisk START)
 
 - Wersja 0.0.3 (w trakcie rozwoju)
