@@ -16,3 +16,4 @@
 
 - Wersja 0.0.3 (w trakcie rozwoju):
   * Dodana pełna funkcjonalność historii biegów (tabela, pamiętanie wyników biegów)
+  * Dodane okno do otwierania pliku tekstowego zawierającego trasę
