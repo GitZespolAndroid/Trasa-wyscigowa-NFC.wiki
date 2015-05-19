@@ -21,3 +21,4 @@
   * W pełni gotowe okno "O aplikacji"
   * Dodane zliczanie przebiegniętego dystansu (liczony od momentu zeskanowania pierwszej nalepki)
   * Poprawienie rysowanie śladu (rysuje się dopiero od zeskanowania pierwszej nalepki)
+  * Dodane: prędkość biegu, wysokość terenu i ilość zeskanowanych oraz wszystkich nalepek w oknie głównym aplikacji
