@@ -18,3 +18,4 @@
   * Dodana pełna funkcjonalność historii biegów (tabela, pamiętanie wyników biegów)
   * Dodane okno do otwierania pliku tekstowego zawierającego trasę
   * Poprawione główne okno aplikacji (mapa w całym oknie i przyciski z informacjami na niej)
+  * W pełni gotowe okno "O aplikacji"
