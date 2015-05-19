@@ -20,4 +20,4 @@
   * Poprawione główne okno aplikacji (mapa w całym oknie i przyciski z informacjami na niej)
   * W pełni gotowe okno "O aplikacji"
   * Dodane zliczanie przebiegniętego dystansu (liczony od momentu zeskanowania pierwszej nalepki)
-  * Poprawienie rysowania śladu (rysuje się dopiero od zeskanowania pierwszej nalepki)
+  * Poprawienie rysowanie śladu (rysuje się dopiero od zeskanowania pierwszej nalepki)
