@@ -23,3 +23,4 @@
   * Poprawienie rysowanie śladu (rysuje się dopiero od zeskanowania pierwszej nalepki)
   * Dodane: prędkość biegu, wysokość terenu i ilość zeskanowanych oraz wszystkich nalepek w oknie głównym aplikacji
   * Poprawiona obsługa stopera (pomiar do 3 miejsc w przypadku milisekund)
+  * Opracowana metoda przekazywania danych do okienek - przekazywanie czasu biegu do okienka służącego do zapisywania nazwy biegu
