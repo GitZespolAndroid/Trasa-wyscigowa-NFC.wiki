@@ -24,3 +24,4 @@
   * Dodane: prędkość biegu, wysokość terenu i ilość zeskanowanych oraz wszystkich nalepek w oknie głównym aplikacji
   * Poprawiona obsługa stopera (pomiar do 3 miejsc w przypadku milisekund)
   * Opracowana metoda przekazywania danych do okienek typu Dialog - przekazywanie czasu biegu do okienka służącego do zapisywania nazwy biegu (tym samym wiadomo jak zrobić przekazywanie pozostałych danych do tych okienek)
+  * Opracowana metoda przekazywania z okienek typu Dialog do innych Activity (gotowy zamysł)
