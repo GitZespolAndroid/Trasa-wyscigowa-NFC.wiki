@@ -27,3 +27,4 @@
   * Zrobione okienko "Informacje o miejscu"
   * Gotowe zapisywanie wyników do historii biegów
   * Dodane mierzenie czasu między zeskanowanymi nalepkami
+  * Poprawione funkcjonowanie wyświetlania informacji o miejscu, w którym jest nalepka
