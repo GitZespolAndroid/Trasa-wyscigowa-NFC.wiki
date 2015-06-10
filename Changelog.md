@@ -26,5 +26,4 @@
   * Powiązanie współrzędnych geograficznych z nalepkami (aby zeskanować nalepkę należy być w odpowiednim miejscu, co uniemożliwia dokonywanie oszustw w postaci np: przeklejania nalepek w inne miejsce)
   * Zrobione okienko "Informacje o miejscu"
   * Gotowe zapisywanie wyników do historii biegów
-  * Opracowana metoda przekazywania danych do okienek typu Dialog - przekazywanie czasu biegu do okienka służącego do zapisywania nazwy biegu (tym samym wiadomo jak zrobić przekazywanie pozostałych danych do tych okienek)
-  * Opracowana metoda przekazywania z okienek typu Dialog do innych Activity (gotowy zamysł)
+  * Dodane mierzenie czasu między zeskanowanymi nalepkami
