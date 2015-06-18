@@ -30,5 +30,5 @@
   * Poprawione funkcjonowanie wyświetlania informacji o miejscu, w którym jest nalepka
 
 - TODO:
-* Ustawienia
-* Facebook
+  * Ustawienia
+  * Facebook
