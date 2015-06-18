@@ -14,7 +14,7 @@
   * Dodane: Zapis biegu do historii, Najwyższy wynik (bez funkcjonalności)
   * Zmienione uruchamianie stopera (uruchamia się dopiero wtedy gdy zostanie zeskanowana pierwsza nalepka, aniżeli wtedy gdy zostanie wciśnięty od razu przycisk START)
 
-- Wersja 0.0.3:
+- Wersja 0.0.3 (oficjalna):
   * Dodana pełna funkcjonalność historii biegów (tabela, pamiętanie wyników biegów)
   * Dodane okno do otwierania pliku tekstowego zawierającego trasę
   * Poprawione główne okno aplikacji (mapa w całym oknie i przyciski z informacjami na niej)
