@@ -29,6 +29,6 @@
   * Dodane mierzenie czasu między zeskanowanymi nalepkami
   * Poprawione funkcjonowanie wyświetlania informacji o miejscu, w którym jest nalepka
 
-TODO:
+- TODO:
 * Ustawienia
 * Facebook
